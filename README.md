@@ -7,13 +7,26 @@ Windows x64 简体中文汉化与还原工具。当前版本：**v1.0.0beta**。
 
 ## 下载与使用
 
-前往 [v1.0.0beta 发布页](https://github.com/xiayuan0817/Azur-Promilia-Chinese-Translation-Script/releases/tag/v1.0.0beta)，下载 `AzurPromilia-JP-Localizer-v1.0.0beta.zip` 并完整解压。
+前往 [v1.0.0beta 发布页](https://github.com/xiayuan0817/This-is-an-empty-repository/releases/tag/v1.0.0beta)，分别下载以下两个文件：
+
+| 文件 | 用途 |
+| --- | --- |
+| `AzurPromilia-JP-Localizer.exe` | 汉化与还原程序 |
+| `AzurPromilia-JP-Resources.apupdate` | 当前版本汉化资源 |
+
+**请将两个文件放在同一文件夹内，无需安装或解压。**
 
 1. 完全退出游戏和启动器，包括托盘图标。
-2. 保持 EXE 与 `日服汉化更新包.apupdate` 位于同一文件夹，双击 `蓝色星原日服汉化工具.exe`。
+2. 保持 EXE 与 `AzurPromilia-JP-Resources.apupdate` 位于同一文件夹，双击 `AzurPromilia-JP-Localizer.exe`。
 3. 启动时自动导入同目录新版更新包；也可在“本地导入”页手动导入。
 4. 在“汉化”页确认安装目录，点击“应用简体中文”。
 5. 需要恢复日文时，在“还原”页操作。
+
+## 后续更新
+
+后续游戏内容适配通过资源包更新，通常无需重新下载程序。下载新版 `AzurPromilia-JP-Resources.apupdate`，放入程序所在文件夹并替换同名旧包，重新启动工具，等待自动导入完成后，再点击“应用简体中文”。
+
+工具已打开时，也可在“本地导入”页选择新版资源包。若程序需要升级，将另行发布通知。
 
 ## 功能
 
@@ -21,7 +34,6 @@ Windows x64 简体中文汉化与还原工具。当前版本：**v1.0.0beta**。
 - 在本地生成汉化资源，操作前自动备份，并保留运行日志。
 - 支持同目录自动导入及手动导入本地 `.apupdate` 更新包。
 - 已安装或旧版更新包自动跳过；未导入资源包时，点击汉化会提示前往“本地导入”。
-- 后续资源适配通过更新包分发；现有处理引擎可以支持的更新无需更换 EXE。
 
 本版不包含语音和反虚化功能。
 
